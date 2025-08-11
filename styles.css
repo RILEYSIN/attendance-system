@@ -1,0 +1,124 @@
+/* Basic CSS Reset & Body Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.dashboard-container {
+    width: 100%;
+    max-width: 960px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+}
+
+/* Header Styles */
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.admin-header h1 {
+    font-size: 2.2rem;
+    color: #1e3a8a;
+}
+
+#admin-logout-btn {
+    padding: 0.6rem 1.2rem;
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#admin-logout-btn:hover {
+    background-color: #b91c1c;
+}
+
+/* Card-like Sections */
+.control-panel, .student-records {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+}
+
+.control-panel h2, .student-records h2 {
+    font-size: 1.5rem;
+    color: #1e3a8a;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 0.75rem;
+}
+
+/* Control Panel */
+#attendance-status-title {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+#attendance-status {
+    font-weight: 700;
+}
+
+#toggle-attendance-btn {
+    padding: 0.7rem 1.5rem;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Student Records */
+.search-bar {
+    margin-bottom: 1.5rem;
+}
+
+#student-search {
+    width: 100%;
+    max-width: 300px;
+    padding: 0.7rem;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th, td {
+    padding: 0.8rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+thead th {
+    background-color: #f8fafc;
+    font-weight: 600;
+    color: #475569;
+}
+
+tbody tr:hover {
+    background-color: #f1f5f9;
+}

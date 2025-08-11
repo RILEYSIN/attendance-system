@@ -1,0 +1,146 @@
+/* Basic CSS Reset & Body Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.dashboard-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    font-size: 2rem;
+    color: #1e3a8a;
+}
+
+#logout-btn {
+    padding: 0.6rem 1.2rem;
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#logout-btn:hover {
+    background-color: #b91c1c;
+}
+
+/* Card Styles */
+.card {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+}
+
+.card h2 {
+    font-size: 1.5rem;
+    color: #1e3a8a;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 0.75rem;
+}
+
+/* Attendance Marker Section */
+.attendance-marker p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+#attendance-status {
+    font-weight: 700;
+}
+
+#attendance-status.closed {
+    color: #dc2626; /* Red */
+}
+
+#attendance-status.open {
+    color: #16a34a; /* Green */
+}
+
+#mark-present-btn {
+    width: auto;
+    padding: 0.8rem 2rem;
+    background-image: linear-gradient(to right, #16a34a 0%, #22c55e 100%);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#mark-present-btn:hover:not(:disabled) {
+    filter: brightness(110%);
+}
+
+#mark-present-btn:disabled {
+    background-image: none;
+    background-color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.message {
+    margin-top: 1rem;
+    font-weight: 600;
+    min-height: 24px; /* Reserve space to prevent layout shift */
+}
+
+/* Attendance History Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th, td {
+    padding: 0.8rem;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+thead th {
+    background-color: #f8fafc;
+    font-weight: 600;
+    color: #475569;
+}
+
+tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+td.status-present {
+    color: #16a34a;
+    font-weight: 600;
+}
+
+td.status-absent {
+    color: #dc2626;
+    font-weight: 600;
+}

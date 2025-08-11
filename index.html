@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="admin-header">
+            <h1>Admin Attendance Dashboard</h1>
+            <button id="admin-logout-btn">Logout</button>
+        </header>
+
+        <section class="control-panel">
+            <h2 id="attendance-status-title">Attendance is currently <span id="attendance-status">Closed</span></h2>
+            <button id="toggle-attendance-btn">Open Attendance</button>
+        </section>
+
+        <section class="student-records">
+            <h2>Student Attendance Records</h2>
+            <div class="search-bar">
+                <input type="text" id="student-search" placeholder="Search for a student...">
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Status</th>
+                        <th>Time In</th>
+                        <th>Sign Out</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="attendance-table-body">
+                    </tbody>
+            </table>
+        </section>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
